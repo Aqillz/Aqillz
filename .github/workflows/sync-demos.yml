@@ -1,0 +1,45 @@
+name: Sync profile demos
+
+on:
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/projects.json"
+      - ".github/sync-demos.py"
+      - ".github/workflows/sync-demos.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-demo-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'Aqillz/Aqillz' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the profile repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: main
+      - name: Refresh the demo list
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/sync-demos.py
+      - name: Publish README changes
+        run: |
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git add -- README.md
+          git diff --cached --check
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh public demo links'
+          git push origin HEAD:refs/heads/main

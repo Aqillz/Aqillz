@@ -1,0 +1,61 @@
+{
+  "featured": ["parcel-desk", "formfolio", "pitchside-intelligence"],
+  "excluded": ["Aqillz.github.io"],
+  "projects": {
+    "parcel-desk": {
+      "title": "ParcelDesk",
+      "group": "Apps and systems",
+      "summary": "Try a campus parcel workflow with sample data. Check in a parcel, track it through pickup, and see how rewards are recorded."
+    },
+    "formfolio": {
+      "title": "Formfolio",
+      "group": "Apps and systems",
+      "summary": "Open a sample PDF, review the detected fields, and export a filled copy from your browser."
+    },
+    "pitchside-intelligence": {
+      "title": "PitchSide Intelligence",
+      "group": "Machine learning and data",
+      "summary": "Replay a simulated football match and see how expected goals and expected threat change as play unfolds."
+    },
+    "alexa-enterprise-hub": {
+      "title": "Alexa+ Enterprise Hub",
+      "group": "Apps and systems",
+      "summary": "Check stockout and expiry risks or try inventory commands. The local app uses FastAPI, SQLite and MCP."
+    },
+    "bakul-bajet": {
+      "title": "Bakul Bajet",
+      "group": "Apps and systems",
+      "summary": "Compare the cost of a grocery basket across three shops in Kuching."
+    },
+    "meeting-intelligence-demo": {
+      "title": "Meeting Intelligence",
+      "group": "Apps and systems",
+      "summary": "Turn a transcript into draft minutes with decisions, action items and open questions."
+    },
+    "agrivision-crop-demo": {
+      "title": "AgriVision",
+      "group": "Machine learning and data",
+      "summary": "Try a MobileNetV2 crop leaf classifier and explore results from a separate Vision Transformer study."
+    },
+    "ames-housing-lab": {
+      "title": "Ames Housing Lab",
+      "group": "Machine learning and data",
+      "summary": "Estimate historical home sale prices with a ridge model and compare a separate Kaggle regression experiment."
+    },
+    "cardiolens-heart-disease": {
+      "title": "CardioLens",
+      "group": "Machine learning and data",
+      "summary": "Explore SHAP explanations and fictional cases from my final-year research. Logistic regression reached 85.25% test accuracy and 90.91% positive-class recall on the held-out split."
+    },
+    "facial-keypoints-detection": {
+      "title": "Facial Keypoints Detection",
+      "group": "Machine learning and data",
+      "summary": "Try facial landmark detection in the browser and explore the PyTorch regression results."
+    },
+    "fraud-risk-lab": {
+      "title": "Fraud Risk Lab",
+      "group": "Machine learning and data",
+      "summary": "Explore fraud classification on synthetic examples and compare aggregate Kaggle results."
+    }
+  }
+}
