@@ -54,9 +54,13 @@ I’m a Computational Science graduate from Universiti Malaysia Sarawak (UNIMAS)
 </details>
 
 <details>
-<summary><strong>More demos</strong> · 1 demo</summary>
+<summary><strong>More demos</strong> · 3 demos</summary>
+
+- **[Malaysia Fuel Vehicle Trends](https://malaysia-fuel-vehicle-trends.streamlit.app/)** · [Source code](https://github.com/Aqillz/malaysia-fuel-vehicle-trends)
 
 - **[Mlbb](https://aqillz.github.io/mlbb/)** · [Source code](https://github.com/Aqillz/mlbb)
+
+- **[Sarawak Utility Consumption](https://sarawak-utility-consumption.streamlit.app/)** · [Source code](https://github.com/Aqillz/sarawak-utility-consumption)
 
 </details>
 
