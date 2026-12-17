@@ -54,7 +54,9 @@ I’m a Computational Science graduate from Universiti Malaysia Sarawak (UNIMAS)
 </details>
 
 <details>
-<summary><strong>More demos</strong> · 3 demos</summary>
+<summary><strong>More demos</strong> · 4 demos</summary>
+
+- **[Malaysia District Crime Analytics](https://aqillz.github.io/malaysia-district-crime-analytics/)** · [Source code](https://github.com/Aqillz/malaysia-district-crime-analytics)
 
 - **[Malaysia Fuel Vehicle Trends](https://malaysia-fuel-vehicle-trends.streamlit.app/)** · [Source code](https://github.com/Aqillz/malaysia-fuel-vehicle-trends)
 
